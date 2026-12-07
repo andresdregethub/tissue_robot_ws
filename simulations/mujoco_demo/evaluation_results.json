@@ -1,0 +1,490 @@
+[
+  {
+    "mode": "nominal",
+    "seed": 300,
+    "parameters": {},
+    "success": true,
+    "lift": 0.1748429066895021,
+    "checks": {
+      "reason": "completed",
+      "pre_release_contact": true,
+      "retry_used": false,
+      "palm_support": true,
+      "final_tissue": [
+        0.2904801980127545,
+        -0.21032783285142717,
+        0.2719903077262915
+      ]
+    }
+  },
+  {
+    "mode": "nominal",
+    "seed": 301,
+    "parameters": {},
+    "success": true,
+    "lift": 0.17950477302510853,
+    "checks": {
+      "reason": "completed",
+      "pre_release_contact": true,
+      "retry_used": false,
+      "palm_support": true,
+      "final_tissue": [
+        0.289220465059952,
+        -0.18344963338447232,
+        0.2719903077262916
+      ]
+    }
+  },
+  {
+    "mode": "nominal",
+    "seed": 302,
+    "parameters": {},
+    "success": true,
+    "lift": 0.17588712571079762,
+    "checks": {
+      "reason": "completed",
+      "pre_release_contact": true,
+      "retry_used": false,
+      "palm_support": true,
+      "final_tissue": [
+        0.31521327903988444,
+        -0.19821841689681688,
+        0.2719903077262916
+      ]
+    }
+  },
+  {
+    "mode": "nominal",
+    "seed": 303,
+    "parameters": {},
+    "success": true,
+    "lift": 0.176722258191976,
+    "checks": {
+      "reason": "completed",
+      "pre_release_contact": true,
+      "retry_used": false,
+      "palm_support": true,
+      "final_tissue": [
+        0.30759092938743055,
+        -0.20946779020363882,
+        0.2719903077262916
+      ]
+    }
+  },
+  {
+    "mode": "nominal",
+    "seed": 304,
+    "parameters": {},
+    "success": true,
+    "lift": 0.17470512795907778,
+    "checks": {
+      "reason": "completed",
+      "pre_release_contact": true,
+      "retry_used": false,
+      "palm_support": true,
+      "final_tissue": [
+        0.29065705920439266,
+        -0.19537955589642847,
+        0.27199030772629157
+      ]
+    }
+  },
+  {
+    "mode": "nominal",
+    "seed": 305,
+    "parameters": {},
+    "success": true,
+    "lift": 0.17527345605537564,
+    "checks": {
+      "reason": "completed",
+      "pre_release_contact": true,
+      "retry_used": false,
+      "palm_support": true,
+      "final_tissue": [
+        0.29310241335735066,
+        -0.19845707574598637,
+        0.2719903077262915
+      ]
+    }
+  },
+  {
+    "mode": "nominal",
+    "seed": 306,
+    "parameters": {},
+    "success": true,
+    "lift": 0.1790360605618445,
+    "checks": {
+      "reason": "completed",
+      "pre_release_contact": true,
+      "retry_used": false,
+      "palm_support": true,
+      "final_tissue": [
+        0.2813301811498749,
+        -0.18615183800310509,
+        0.2719903077262917
+      ]
+    }
+  },
+  {
+    "mode": "nominal",
+    "seed": 307,
+    "parameters": {},
+    "success": true,
+    "lift": 0.17713704704564676,
+    "checks": {
+      "reason": "completed",
+      "pre_release_contact": true,
+      "retry_used": false,
+      "palm_support": true,
+      "final_tissue": [
+        0.30160924559528685,
+        -0.18443335442924474,
+        0.2719903077262917
+      ]
+    }
+  },
+  {
+    "mode": "nominal",
+    "seed": 308,
+    "parameters": {},
+    "success": true,
+    "lift": 0.1763980038791681,
+    "checks": {
+      "reason": "completed",
+      "pre_release_contact": true,
+      "retry_used": false,
+      "palm_support": true,
+      "final_tissue": [
+        0.30923965016145116,
+        -0.2003754969593449,
+        0.2719903077262916
+      ]
+    }
+  },
+  {
+    "mode": "nominal",
+    "seed": 309,
+    "parameters": {},
+    "success": true,
+    "lift": 0.17983850099724397,
+    "checks": {
+      "reason": "completed",
+      "pre_release_contact": true,
+      "retry_used": false,
+      "palm_support": true,
+      "final_tissue": [
+        0.3146460017202005,
+        -0.195730008737413,
+        0.27199030772629157
+      ]
+    }
+  },
+  {
+    "mode": "moving",
+    "seed": 310,
+    "parameters": {},
+    "success": true,
+    "lift": 0.17582824066166497,
+    "checks": {
+      "reason": "completed",
+      "pre_release_contact": true,
+      "retry_used": false,
+      "palm_support": true,
+      "final_tissue": [
+        0.29800612048003866,
+        -0.1823755923891588,
+        0.2719903077262916
+      ]
+    }
+  },
+  {
+    "mode": "moving",
+    "seed": 311,
+    "parameters": {},
+    "success": true,
+    "lift": 0.1784424214034268,
+    "checks": {
+      "reason": "completed",
+      "pre_release_contact": true,
+      "retry_used": false,
+      "palm_support": true,
+      "final_tissue": [
+        0.2911962621584859,
+        -0.18068925956286097,
+        0.2719903077262917
+      ]
+    }
+  },
+  {
+    "mode": "moving",
+    "seed": 312,
+    "parameters": {},
+    "success": true,
+    "lift": 0.1761101456757096,
+    "checks": {
+      "reason": "completed",
+      "pre_release_contact": true,
+      "retry_used": false,
+      "palm_support": true,
+      "final_tissue": [
+        0.29315590783284595,
+        -0.20874537736439458,
+        0.2719903077262917
+      ]
+    }
+  },
+  {
+    "mode": "moving",
+    "seed": 313,
+    "parameters": {},
+    "success": true,
+    "lift": 0.17720683376965535,
+    "checks": {
+      "reason": "completed",
+      "pre_release_contact": true,
+      "retry_used": false,
+      "palm_support": true,
+      "final_tissue": [
+        0.30073719206599026,
+        -0.19320199053007917,
+        0.2719903077262916
+      ]
+    }
+  },
+  {
+    "mode": "moving",
+    "seed": 314,
+    "parameters": {},
+    "success": true,
+    "lift": 0.1759998346023377,
+    "checks": {
+      "reason": "completed",
+      "pre_release_contact": true,
+      "retry_used": false,
+      "palm_support": true,
+      "final_tissue": [
+        0.30374079098201084,
+        -0.1878849170244888,
+        0.27199030772629146
+      ]
+    }
+  },
+  {
+    "mode": "miss_retry",
+    "seed": 320,
+    "parameters": {},
+    "success": true,
+    "lift": 0.17505581896185413,
+    "checks": {
+      "reason": "completed",
+      "pre_release_contact": true,
+      "retry_used": true,
+      "palm_support": true,
+      "final_tissue": [
+        0.2833871952301264,
+        -0.1948517660489753,
+        0.2719903077262916
+      ]
+    }
+  },
+  {
+    "mode": "miss_retry",
+    "seed": 321,
+    "parameters": {},
+    "success": true,
+    "lift": 0.17502622521439515,
+    "checks": {
+      "reason": "completed",
+      "pre_release_contact": true,
+      "retry_used": true,
+      "palm_support": true,
+      "final_tissue": [
+        0.2946592028562405,
+        -0.19145989671756702,
+        0.2719903077262917
+      ]
+    }
+  },
+  {
+    "mode": "miss_retry",
+    "seed": 322,
+    "parameters": {},
+    "success": true,
+    "lift": 0.1757167332831937,
+    "checks": {
+      "reason": "completed",
+      "pre_release_contact": true,
+      "retry_used": true,
+      "palm_support": true,
+      "final_tissue": [
+        0.286356060852885,
+        -0.21000088502870465,
+        0.2719903077262916
+      ]
+    }
+  },
+  {
+    "mode": "miss_retry",
+    "seed": 323,
+    "parameters": {},
+    "success": true,
+    "lift": 0.17638788472184935,
+    "checks": {
+      "reason": "completed",
+      "pre_release_contact": true,
+      "retry_used": true,
+      "palm_support": true,
+      "final_tissue": [
+        0.31427217975009786,
+        -0.19073822041979152,
+        0.2719903077262916
+      ]
+    }
+  },
+  {
+    "mode": "miss_retry",
+    "seed": 324,
+    "parameters": {},
+    "success": true,
+    "lift": 0.17566706422064265,
+    "checks": {
+      "reason": "completed",
+      "pre_release_contact": true,
+      "retry_used": true,
+      "palm_support": true,
+      "final_tissue": [
+        0.297706701711775,
+        -0.20795350152356798,
+        0.2719903077262917
+      ]
+    }
+  },
+  {
+    "mode": "randomized",
+    "seed": 350,
+    "parameters": {
+      "yaw_rad": -0.04529065435305865,
+      "mass_kg": 0.006176172048830322,
+      "friction": 0.9225595298029166
+    },
+    "success": true,
+    "lift": 0.1774911263917101,
+    "checks": {
+      "reason": "completed",
+      "pre_release_contact": true,
+      "retry_used": false,
+      "palm_support": true,
+      "final_tissue": [
+        0.29655996356747516,
+        -0.19378324514931358,
+        0.27242759782990483
+      ]
+    }
+  },
+  {
+    "mode": "randomized",
+    "seed": 351,
+    "parameters": {
+      "yaw_rad": -0.07290614552422447,
+      "mass_kg": 0.009391194532922418,
+      "friction": 0.917089369692283
+    },
+    "success": true,
+    "lift": 0.1762330538723756,
+    "checks": {
+      "reason": "completed",
+      "pre_release_contact": true,
+      "retry_used": false,
+      "palm_support": true,
+      "final_tissue": [
+        0.28084933155554215,
+        -0.19839304495968377,
+        0.272427597829905
+      ]
+    }
+  },
+  {
+    "mode": "randomized",
+    "seed": 352,
+    "parameters": {
+      "yaw_rad": -0.0530294079983457,
+      "mass_kg": 0.007254750855538714,
+      "friction": 1.4161217120896086
+    },
+    "success": true,
+    "lift": 0.17775671994743392,
+    "checks": {
+      "reason": "completed",
+      "pre_release_contact": true,
+      "retry_used": false,
+      "palm_support": true,
+      "final_tissue": [
+        0.30639088864798686,
+        -0.19411020156033879,
+        0.2722919236438433
+      ]
+    }
+  },
+  {
+    "mode": "randomized",
+    "seed": 353,
+    "parameters": {
+      "yaw_rad": -0.00870799171576453,
+      "mass_kg": 0.009174252261968767,
+      "friction": 1.4502503278016707
+    },
+    "success": true,
+    "lift": 0.17955431919610487,
+    "checks": {
+      "reason": "completed",
+      "pre_release_contact": true,
+      "retry_used": false,
+      "palm_support": true,
+      "final_tissue": [
+        0.3047561716848883,
+        -0.19082104303058353,
+        0.2722765595058088
+      ]
+    }
+  },
+  {
+    "mode": "randomized",
+    "seed": 354,
+    "parameters": {
+      "yaw_rad": 0.028169544165442983,
+      "mass_kg": 0.008640181225951447,
+      "friction": 1.0128352731075418
+    },
+    "success": true,
+    "lift": 0.1795345724844678,
+    "checks": {
+      "reason": "completed",
+      "pre_release_contact": true,
+      "retry_used": false,
+      "palm_support": true,
+      "final_tissue": [
+        0.28302162158904653,
+        -0.18213467968343605,
+        0.2724248059169749
+      ]
+    }
+  },
+  {
+    "mode": "no_grip",
+    "seed": 330,
+    "parameters": {},
+    "success": false,
+    "lift": 0.0,
+    "checks": {
+      "reason": "timeout: close",
+      "pre_release_contact": false,
+      "retry_used": false,
+      "palm_support": false,
+      "final_tissue": [
+        0.374203546197288,
+        0.02115863418119822,
+        0.11949030772629136
+      ]
+    }
+  }
+]

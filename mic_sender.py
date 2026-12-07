@@ -14,12 +14,13 @@ import socket
 import time
 
 import sounddevice as sd
+import numpy as np
 
 SAMPLE_RATE = 16000
 CHUNK_SAMPLES = int(SAMPLE_RATE * 0.5)
 
 parser = argparse.ArgumentParser()
-parser.add_argument("--ip", default=os.environ.get("WSL_IP", "172.20.193.245"))
+parser.add_argument("--ip", default=os.environ.get("WSL_IP", "127.0.0.1"))
 parser.add_argument("--port", type=int, default=9998)
 parser.add_argument("--device", type=int, default=None,
                     help="input device index (see --list-devices)")
@@ -46,12 +47,18 @@ def try_connect():
 
 
 print("Starting microphone. Press Ctrl+C to stop.")
+print('Input device:',sd.query_devices(args.device,'input')['name'],flush=True)
 sock = None
+last_level=0.
 try:
     with sd.InputStream(device=args.device, samplerate=SAMPLE_RATE, channels=1,
                         dtype="int16", blocksize=CHUNK_SAMPLES) as microphone:
         while True:
             audio, overflowed = microphone.read(CHUNK_SAMPLES)
+            now=time.monotonic()
+            if now-last_level>=3:
+                samples=audio.astype(np.float32)/32768
+                print(f'Mic peak={np.max(np.abs(samples)):.4f} RMS={np.sqrt(np.mean(samples*samples)):.4f}',flush=True);last_level=now
             if overflowed:
                 print("Warning: microphone buffer overflow")
 

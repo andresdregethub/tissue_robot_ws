@@ -1,0 +1,102 @@
+[
+  {
+    "seed": 340,
+    "success": true,
+    "light_scale": 1.0985158719858372,
+    "initial_localization_error": {
+      "tissue_m": 0.0012912372030797071,
+      "hand_m": 0.004047579168530145
+    },
+    "checks": {
+      "reason": "completed",
+      "pre_release_contact": true,
+      "retry_used": false,
+      "palm_support": true,
+      "final_tissue": [
+        0.2993905371136353,
+        -0.178750672407713,
+        0.2719903077262916
+      ]
+    }
+  },
+  {
+    "seed": 341,
+    "success": true,
+    "light_scale": 1.0332092017828232,
+    "initial_localization_error": {
+      "tissue_m": 0.0009637044092795431,
+      "hand_m": 0.004899473043627418
+    },
+    "checks": {
+      "reason": "completed",
+      "pre_release_contact": true,
+      "retry_used": false,
+      "palm_support": true,
+      "final_tissue": [
+        0.2842818692787827,
+        -0.16831461145730783,
+        0.2719903077262916
+      ]
+    }
+  },
+  {
+    "seed": 342,
+    "success": true,
+    "light_scale": 1.0297379094258086,
+    "initial_localization_error": {
+      "tissue_m": 0.0006386977212379074,
+      "hand_m": 0.00480380378702764
+    },
+    "checks": {
+      "reason": "completed",
+      "pre_release_contact": true,
+      "retry_used": false,
+      "palm_support": true,
+      "final_tissue": [
+        0.27491475759958006,
+        -0.2013789399775565,
+        0.2719903077262916
+      ]
+    }
+  },
+  {
+    "seed": 343,
+    "success": true,
+    "light_scale": 1.0861208058441318,
+    "initial_localization_error": {
+      "tissue_m": 0.0012671626445880284,
+      "hand_m": 0.005308055146123569
+    },
+    "checks": {
+      "reason": "completed",
+      "pre_release_contact": true,
+      "retry_used": false,
+      "palm_support": true,
+      "final_tissue": [
+        0.27911885001946507,
+        -0.20205491379310833,
+        0.2719903077262917
+      ]
+    }
+  },
+  {
+    "seed": 344,
+    "success": true,
+    "light_scale": 1.0596467727687326,
+    "initial_localization_error": {
+      "tissue_m": 0.0016736279947914012,
+      "hand_m": 0.0036481158298431763
+    },
+    "checks": {
+      "reason": "completed",
+      "pre_release_contact": true,
+      "retry_used": false,
+      "palm_support": true,
+      "final_tissue": [
+        0.30624485060894807,
+        -0.19060067394993543,
+        0.27199030772629174
+      ]
+    }
+  }
+]

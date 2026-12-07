@@ -1,5 +1,6 @@
 
 import cv2
+import os
 import socket
 import struct
 import time
@@ -9,7 +10,7 @@ import time
 # 1. CONNECTION SETTINGS
 # ==========================================================
 
-WSL_IP = "172.20.193.245"
+WSL_IP = os.environ.get('WSL_IP','127.0.0.1')
 PORT = 9999
 
 CAMERA_INDEX = 0

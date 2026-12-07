@@ -595,3 +595,7 @@ Possible future improvements include:
 - Develop a dedicated ROS 2 subscriber for the robot behavior subsystem.
 - Test the complete perception-to-behavior trigger.
 - Integrate the trigger with the simulated tissue-delivery robot.
+
+## MuJoCo delivery demo
+
+See [MuJoCo demo setup and commands](simulations/mujoco_demo/README.md). This integrates the existing root-level visual/audio monitor with the trained physical delivery demonstration.

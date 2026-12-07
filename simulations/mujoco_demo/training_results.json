@@ -1,0 +1,286 @@
+{
+  "attempts": [
+    {
+      "seed": 200,
+      "success": true,
+      "parameters": {}
+    },
+    {
+      "seed": 201,
+      "success": true,
+      "parameters": {
+        "yaw_rad": -0.0069133620281805475,
+        "mass_kg": 0.007663746012579412,
+        "friction": 1.0784240878437492
+      }
+    },
+    {
+      "seed": 202,
+      "success": true,
+      "parameters": {}
+    },
+    {
+      "seed": 203,
+      "success": true,
+      "parameters": {
+        "yaw_rad": -0.05156193484542204,
+        "mass_kg": 0.006369916768622585,
+        "friction": 0.9552938825297306
+      }
+    },
+    {
+      "seed": 204,
+      "success": true,
+      "parameters": {}
+    },
+    {
+      "seed": 205,
+      "success": true,
+      "parameters": {
+        "yaw_rad": 0.07324015647526384,
+        "mass_kg": 0.01133336972989513,
+        "friction": 1.0538967098036585
+      }
+    },
+    {
+      "seed": 206,
+      "success": true,
+      "parameters": {}
+    },
+    {
+      "seed": 207,
+      "success": true,
+      "parameters": {
+        "yaw_rad": -0.02804590367682154,
+        "mass_kg": 0.011947692469388368,
+        "friction": 1.0508034885087438
+      }
+    },
+    {
+      "seed": 208,
+      "success": true,
+      "parameters": {}
+    },
+    {
+      "seed": 209,
+      "success": true,
+      "parameters": {
+        "yaw_rad": 0.07551500228759651,
+        "mass_kg": 0.011890101918279897,
+        "friction": 1.1796180469322013
+      }
+    },
+    {
+      "seed": 210,
+      "success": true,
+      "parameters": {}
+    },
+    {
+      "seed": 211,
+      "success": true,
+      "parameters": {
+        "yaw_rad": 0.05378063119679237,
+        "mass_kg": 0.00775315784280995,
+        "friction": 1.0252873131641957
+      }
+    },
+    {
+      "seed": 212,
+      "success": true,
+      "parameters": {}
+    },
+    {
+      "seed": 213,
+      "success": true,
+      "parameters": {
+        "yaw_rad": -0.06543017351619419,
+        "mass_kg": 0.00621770407870538,
+        "friction": 1.3682407574851498
+      }
+    },
+    {
+      "seed": 214,
+      "success": true,
+      "parameters": {}
+    },
+    {
+      "seed": 215,
+      "success": true,
+      "parameters": {
+        "yaw_rad": -0.03842689843611291,
+        "mass_kg": 0.011060578828565662,
+        "friction": 1.2879708480964234
+      }
+    },
+    {
+      "seed": 216,
+      "success": true,
+      "parameters": {}
+    },
+    {
+      "seed": 217,
+      "success": true,
+      "parameters": {
+        "yaw_rad": -0.02440392873419013,
+        "mass_kg": 0.007703625413647584,
+        "friction": 1.313020960589265
+      }
+    },
+    {
+      "seed": 218,
+      "success": true,
+      "parameters": {}
+    },
+    {
+      "seed": 219,
+      "success": true,
+      "parameters": {
+        "yaw_rad": -0.03547949591330129,
+        "mass_kg": 0.009052906047913447,
+        "friction": 1.3673636449923028
+      }
+    },
+    {
+      "seed": 220,
+      "success": true,
+      "parameters": {}
+    },
+    {
+      "seed": 221,
+      "success": true,
+      "parameters": {
+        "yaw_rad": 0.049721667899772184,
+        "mass_kg": 0.01092473185360375,
+        "friction": 1.2313827734448166
+      }
+    },
+    {
+      "seed": 222,
+      "success": true,
+      "parameters": {}
+    },
+    {
+      "seed": 223,
+      "success": true,
+      "parameters": {
+        "yaw_rad": -0.05356101560240289,
+        "mass_kg": 0.01160313023820236,
+        "friction": 1.2371940321248693
+      }
+    },
+    {
+      "seed": 224,
+      "success": true,
+      "parameters": {}
+    },
+    {
+      "seed": 225,
+      "success": true,
+      "parameters": {
+        "yaw_rad": 0.010521523619425571,
+        "mass_kg": 0.006063527338868646,
+        "friction": 1.0471478045759803
+      }
+    },
+    {
+      "seed": 226,
+      "success": true,
+      "parameters": {}
+    },
+    {
+      "seed": 227,
+      "success": true,
+      "parameters": {
+        "yaw_rad": 0.012109188723043965,
+        "mass_kg": 0.00636228718099131,
+        "friction": 1.4793492755430244
+      }
+    },
+    {
+      "seed": 228,
+      "success": true,
+      "parameters": {}
+    },
+    {
+      "seed": 229,
+      "success": true,
+      "parameters": {
+        "yaw_rad": -0.026788933005929362,
+        "mass_kg": 0.006100818406484283,
+        "friction": 1.1320405889007434
+      }
+    },
+    {
+      "seed": 230,
+      "success": true,
+      "parameters": {}
+    },
+    {
+      "seed": 231,
+      "success": true,
+      "parameters": {
+        "yaw_rad": 0.06697791239740165,
+        "mass_kg": 0.011228241070917834,
+        "friction": 0.9132445233560846
+      }
+    },
+    {
+      "seed": 232,
+      "success": true,
+      "parameters": {}
+    },
+    {
+      "seed": 233,
+      "success": true,
+      "parameters": {
+        "yaw_rad": -0.01791000665736766,
+        "mass_kg": 0.006229359326772104,
+        "friction": 1.1690441103368516
+      }
+    },
+    {
+      "seed": 234,
+      "success": true,
+      "parameters": {}
+    },
+    {
+      "seed": 235,
+      "success": true,
+      "parameters": {
+        "yaw_rad": 0.005710437489342524,
+        "mass_kg": 0.006605026822380534,
+        "friction": 0.9782280293744336
+      }
+    },
+    {
+      "seed": 236,
+      "success": true,
+      "parameters": {}
+    },
+    {
+      "seed": 237,
+      "success": true,
+      "parameters": {
+        "yaw_rad": 0.07426501127193962,
+        "mass_kg": 0.01179733158262464,
+        "friction": 1.1646252395040548
+      }
+    },
+    {
+      "seed": 238,
+      "success": true,
+      "parameters": {}
+    },
+    {
+      "seed": 239,
+      "success": true,
+      "parameters": {
+        "yaw_rad": -0.025306766749775063,
+        "mass_kg": 0.0064540048929933435,
+        "friction": 1.250926244474174
+      }
+    }
+  ],
+  "successes": 40,
+  "decision_samples": 400
+}

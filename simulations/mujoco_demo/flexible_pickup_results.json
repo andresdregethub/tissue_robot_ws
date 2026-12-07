@@ -1,0 +1,119 @@
+[
+  {
+    "seed": 0,
+    "completed": false,
+    "two_finger_contact": true,
+    "max_lift_m": 0.0,
+    "reason": "Teacher did not satisfy physical contact/lift/handoff checks",
+    "events": [
+      {
+        "stage": "approach",
+        "tissue": [
+          0.37498842438560853,
+          -0.011510230289720086,
+          0.10131928143089379
+        ],
+        "sim_time": 2.1599999999999837,
+        "grasp_contact": false
+      },
+      {
+        "stage": "descend",
+        "tissue": [
+          0.3783785430775153,
+          -0.006468734916375058,
+          0.09812559704572024
+        ],
+        "sim_time": 4.779999999999696,
+        "grasp_contact": false
+      },
+      {
+        "stage": "close",
+        "tissue": [
+          0.3783815727039907,
+          -0.006340114675456482,
+          0.09792380356535683
+        ],
+        "sim_time": 5.7799999999995855,
+        "grasp_contact": false
+      }
+    ]
+  },
+  {
+    "seed": 1,
+    "completed": false,
+    "two_finger_contact": true,
+    "max_lift_m": 0.0,
+    "reason": "Teacher did not satisfy physical contact/lift/handoff checks",
+    "events": [
+      {
+        "stage": "approach",
+        "tissue": [
+          0.36851674727611794,
+          0.022522494653442367,
+          0.10171126422594522
+        ],
+        "sim_time": 2.0999999999999903,
+        "grasp_contact": false
+      },
+      {
+        "stage": "descend",
+        "tissue": [
+          0.37210557833427443,
+          0.017461361536192287,
+          0.09811563050301403
+        ],
+        "sim_time": 4.719999999999702,
+        "grasp_contact": false
+      },
+      {
+        "stage": "close",
+        "tissue": [
+          0.3721257220700513,
+          0.017351256557877878,
+          0.09792351747659583
+        ],
+        "sim_time": 5.719999999999592,
+        "grasp_contact": false
+      }
+    ]
+  },
+  {
+    "seed": 2,
+    "completed": false,
+    "two_finger_contact": true,
+    "max_lift_m": 0.0,
+    "reason": "Teacher did not satisfy physical contact/lift/handoff checks",
+    "events": [
+      {
+        "stage": "approach",
+        "tissue": [
+          0.35401587577111937,
+          -0.010075491173627734,
+          0.10327563253554335
+        ],
+        "sim_time": 1.9000000000000015,
+        "grasp_contact": false
+      },
+      {
+        "stage": "descend",
+        "tissue": [
+          0.35958323812000553,
+          -0.01510073480763075,
+          0.09820275697648201
+        ],
+        "sim_time": 4.519999999999724,
+        "grasp_contact": false
+      },
+      {
+        "stage": "close",
+        "tissue": [
+          0.3596044284648471,
+          -0.0152528135484258,
+          0.09792865520049218
+        ],
+        "sim_time": 5.519999999999614,
+        "grasp_contact": false
+      }
+    ]
+  }
+]

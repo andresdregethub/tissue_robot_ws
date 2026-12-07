@@ -1,0 +1,31 @@
+{
+  "source": "https://github.com/gazebosim/gazebo-classic/blob/b22c6e15e52299865b31093b8feebc9ca19e26e8/media/models/sitting.dae",
+  "license": "Apache-2.0; see GAZEBO_COPYING",
+  "modifications": "Baked authored seated pose with raised receiving palm; removed animation and skinning; recalculated normals.",
+  "vertices": 7845,
+  "triangles": 15627,
+  "palm_center": [
+    0.22,
+    0.53,
+    0.38
+  ],
+  "seat_center": [
+    0,
+    0.04,
+    -0.16
+  ],
+  "floor_z": -0.6455580885296661,
+  "bounds": [
+    [
+      -0.3248994587326792,
+      -0.11202804068927404,
+      -0.6455580885296661
+    ],
+    [
+      0.29011852080821504,
+      0.6796860492881119,
+      0.6542546506235237
+    ]
+  ],
+  "source_sha256": "f0c3a122133152e62c5eadff0fb19b0cb87d865178cf199d5a2c6bf7dbe26afe"
+}

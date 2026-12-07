@@ -56,16 +56,17 @@ def env_bool(name, default):
 HERE = Path(__file__).resolve().parent
 
 HOST = "0.0.0.0"
-CAMERA_PORT = 9999
-AUDIO_PORT = 9998
+CAMERA_PORT = int(os.environ.get('CAMERA_PORT',9999))
+AUDIO_PORT = int(os.environ.get('AUDIO_PORT',9998))
 
-FACE_MODEL = Path(os.environ.get("FACE_MODEL", HERE / "models" / "face_landmarker.task"))
-HAND_MODEL = Path(os.environ.get("HAND_MODEL", HERE / "models" / "hand_landmarker.task"))
+FACE_MODEL = Path(os.environ.get("FACE_MODEL", HERE / "src" / "vision_system" / "models" / "face_landmarker.task"))
+HAND_MODEL = Path(os.environ.get("HAND_MODEL", HERE / "src" / "vision_system" / "models" / "hand_landmarker.task"))
 YAMNET_HANDLE = os.environ.get("YAMNET_HANDLE", "https://tfhub.dev/google/yamnet/1")
 
 # Where the arm script looks for its trigger. Must be the SAME file the arm
 # script watches (its folder + "sneeze.flag"). Set SNEEZE_FLAG_PATH!
 SNEEZE_FLAG_PATH = os.environ.get("SNEEZE_FLAG_PATH", str(HERE / "sneeze.flag"))
+WRITE_LEGACY_FLAG = env_bool('WRITE_LEGACY_FLAG', True)
 
 # --- audio ---
 SAMPLE_RATE = 16000
@@ -78,7 +79,7 @@ YAMNET_WINDOW = 0.96
 
 # TUNE THIS: re-run evaluate_audio.py (stereo-fixed) and pick a value from the
 # new sneeze_maximum numbers. 0.75 caught only ~10% of sneezes in the old data.
-SNEEZE_THRESHOLD = env_float("SNEEZE_THRESHOLD", 0.25)
+SNEEZE_THRESHOLD = env_float("SNEEZE_THRESHOLD", 0.05)
 AUDIO_COOLDOWN = env_float("AUDIO_COOLDOWN", 5.0)
 # Optional: ignore a frame where Cough scores higher than Sneeze. Some real
 # sneezes also trigger Cough, so test on your clips before enabling.
@@ -448,6 +449,8 @@ class RosBridge:
     def event(self):
         if self.ok:
             self.pub["event"].publish(self.Bool(data=True))
+            # Ordered pulse on the same publisher: rearm the rising-edge bridge.
+            self.pub["event"].publish(self.Bool(data=False))
 
     def close(self):
         if self.ok:
@@ -497,10 +500,11 @@ def main():
             return
         last_fire = now
         banner_until = now + 3.0
-        if sample is not None:
-            write_sneeze_flag(sample[1], sample[2])
-        else:
-            write_sneeze_flag()
+        if WRITE_LEGACY_FLAG:
+            if sample is not None:
+                write_sneeze_flag(sample[1], sample[2])
+            else:
+                write_sneeze_flag()
         ros.event()
         print("\n========================================")
         print(f"*** SNEEZE DETECTED ({reason}) ***")
@@ -549,6 +553,7 @@ def main():
                 put_text(view, f"Sneeze score: {audio.current_score():.2f} "
                                f"(thr {SNEEZE_THRESHOLD})  audio {'OK' if audio.alive() else 'NO SIGNAL'}",
                          75, (255, 255, 0))
+                put_text(view, 'S: manual trigger | Q: quit', 100, (255,255,255), .5)
                 if now < banner_until:
                     put_text(view, "SNEEZE DETECTED - TISSUE ON ITS WAY", 115, (0, 0, 255), 0.8)
                 try:
