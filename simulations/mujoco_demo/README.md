@@ -48,7 +48,7 @@ From the repository root, in two PowerShell terminals:
 
 Use Space in MuJoCo or S in the monitor for a manual trigger. Sneeze recognition
 requires both recent audio and hand-near-face cues. The current audio threshold
-is 0.05 and is experimental; false positives are possible. Use `-Threshold 0.25`
+is 0.25 and is experimental; false positives are possible. Use `-Threshold 0.30`
 to adjust, `-MicDevice N` to select a device, and `-Distro` if Ubuntu has another
 WSL registration name. `-Python` permits another Windows interpreter;
 `-VisionPython` permits another WSL interpreter. The default WSL user is used

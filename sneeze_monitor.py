@@ -79,7 +79,7 @@ YAMNET_WINDOW = 0.96
 
 # TUNE THIS: re-run evaluate_audio.py (stereo-fixed) and pick a value from the
 # new sneeze_maximum numbers. 0.75 caught only ~10% of sneezes in the old data.
-SNEEZE_THRESHOLD = env_float("SNEEZE_THRESHOLD", 0.05)
+SNEEZE_THRESHOLD = env_float("SNEEZE_THRESHOLD", 0.25)
 AUDIO_COOLDOWN = env_float("AUDIO_COOLDOWN", 5.0)
 # Optional: ignore a frame where Cough scores higher than Sneeze. Some real
 # sneezes also trigger Cough, so test on your clips before enabling.

@@ -11,7 +11,7 @@ import sneeze_monitor as monitor
 import numpy as np
 
 def main():
-    assert monitor.SNEEZE_THRESHOLD==.05
+    assert monitor.SNEEZE_THRESHOLD==.25
     model,si,ci=monitor.load_yamnet();print('PASS: YAMNet loaded and warmed up',flush=True)
     detector=monitor.Vision();detector.hand_samples=deque([(100.,.2,.3),(101.,.4,.5)])
     assert detector.nearest_hand_sample(100.8)==(101.,.4,.5)

@@ -1,4 +1,4 @@
-param([switch]$Auto,[switch]$Perception,[switch]$MovingHand,[switch]$Vision,[switch]$MissOnce,[switch]$Headless,[switch]$Check,[int]$Seed=0,[double]$Threshold=0.05,[int]$MicDevice=-1,[string]$Distro='Ubuntu',[string]$LinuxUser,[string]$VisionPython,[string]$Python)
+param([switch]$Auto,[switch]$Perception,[switch]$MovingHand,[switch]$Vision,[switch]$MissOnce,[switch]$Headless,[switch]$Check,[int]$Seed=0,[double]$Threshold=0.25,[int]$MicDevice=-1,[string]$Distro='Ubuntu',[string]$LinuxUser,[string]$VisionPython,[string]$Python)
 $ErrorActionPreference='Stop'
 $repo=(Resolve-Path (Join-Path $PSScriptRoot '../..')).Path
 if (-not $Python) {

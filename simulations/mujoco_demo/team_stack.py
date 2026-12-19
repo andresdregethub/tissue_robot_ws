@@ -10,7 +10,7 @@ def listening():
             if fields[3]=='0A':ports.add(int(fields[1].split(':')[-1],16))
     return ports
 def main():
-    p=argparse.ArgumentParser();p.add_argument('--workspace',type=Path,required=True);p.add_argument('--threshold',type=float,default=.05);p.add_argument('--vision-python',type=Path);p.add_argument('--check',action='store_true');args=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument('--workspace',type=Path,required=True);p.add_argument('--threshold',type=float,default=.25);p.add_argument('--vision-python',type=Path);p.add_argument('--check',action='store_true');args=p.parse_args()
     state=ROOT/'team_status.json';stop=ROOT/'team_stop';logs=ROOT/'logs';logs.mkdir(exist_ok=True)
     def status(value,detail=''):
         tmp=state.with_suffix('.tmp');tmp.write_text(json.dumps({'state':value,'detail':detail}));tmp.replace(state)

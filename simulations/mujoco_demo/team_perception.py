@@ -3,7 +3,7 @@ import argparse,json,os,subprocess,time,sys
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent
 def main():
-    p=argparse.ArgumentParser();p.add_argument('--distro',default='Ubuntu');p.add_argument('--user');p.add_argument('--vision-python');p.add_argument('--sender-python',type=Path,default=Path(sys.executable));p.add_argument('--mic-device',type=int);p.add_argument('--threshold',type=float,default=.05);p.add_argument('--check',action='store_true');args=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument('--distro',default='Ubuntu');p.add_argument('--user');p.add_argument('--vision-python');p.add_argument('--sender-python',type=Path,default=Path(sys.executable));p.add_argument('--mic-device',type=int);p.add_argument('--threshold',type=float,default=.25);p.add_argument('--check',action='store_true');args=p.parse_args()
     wsl=['wsl.exe','-d',args.distro]
     if args.user:wsl+=['-u',args.user]
     sender_root=ROOT.parents[1]
